@@ -1,0 +1,428 @@
+    :root {
+        view-transition-name: root;
+    }
+    html{
+        -ms-text-size-adjust: 100%;
+        -webkit-text-size-adjust: 100%;
+        -webkit-tap-highlight-color: transparent;
+        display: block;
+    }
+    html, body{
+        background: #f2f2f2 url(https://assets.siakadcloud.com/assets/v1/img/pattern/pat_04.png) repeat;
+        min-height: 100%;
+        overflow-x: hidden !important;
+        font-family: "Source Sans Pro", Helvetica, Arial, sans-serif;
+    }
+    body, html, input, label, select, textarea {
+        font-weight: 400;
+    }
+    body, html{
+        font-size: 15px;
+    }
+    body, html, h1, h2, h3, h4, h5, h6 {
+        font-family: "Poppins";
+    }
+    a {
+        text-decoration: none;
+    }
+    .h1, .h2, .h3, h1, h2, h3 {
+        margin-top: 20px;
+        margin-bottom: 10px;
+    }
+    .h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6 {
+        font-family: inherit;
+        font-weight: 500;
+        line-height: 1.1;
+        color: inherit;
+    }
+    body {
+        line-height: 1.42857;
+        color: #333;
+    }
+    body {
+        display: block;
+        margin: 8px;
+    }
+    body, figure {
+        margin: 0;
+    }   
+    div {
+        display: block;
+        unicode-bidi: isolate;
+    }
+    p {
+        margin: 0 0 10px;
+        font-size: 14px;
+        display: block;
+        margin-block-start: 1em;
+        margin-block-end: 1em;
+        margin-inline-start: 0px;
+        margin-inline-end: 0px;
+        unicode-bidi: isolate;
+    }
+    .h2, h2 {
+        font-size: 30px;
+    }
+    .h3, h3 {
+        font-size: 24px;
+    }
+    h2 {
+        display: block;
+        font-size: 1.5em;
+        margin-block-start: 0.83em;
+        margin-block-end: 0.83em;
+        margin-inline-start: 0px;
+        margin-inline-end: 0px;
+        font-weight: bold;
+        unicode-bidi: isolate;
+    }
+    h3 {
+        display: block;
+        font-size: 1.17em;
+        margin-block-start: 1em;
+        margin-block-end: 1em;
+        margin-inline-start: 0px;
+        margin-inline-end: 0px;
+        font-weight: bold;
+        unicode-bidi: isolate;
+    }
+    b, optgroup, strong {
+        font-weight: 700;
+    }
+    
+    .container-fluid:after, .container-fluid:before, .container:after, .container:before, .row:after, .row:before {
+        display: table;
+        content: " ";
+    }
+    .btn-group-vertical > .btn-group:after,
+    .btn-toolbar:after,
+    .clearfix:after,
+    .container-fluid:after,
+    .container:after,
+    .dropdown-menu > li > a,
+    .form-horizontal .form-group:after,
+    .modal-footer:after,
+    .modal-header:after,
+    .nav:after,
+    .navbar-collapse:after,
+    .navbar-header:after,
+    .pager:after,
+    .panel-body:after,
+    .row:after,
+    .wrapper :after {
+        clear: both;
+    }
+    *, :after, :before {
+        -webkit-box-sizing: border-box;
+        -moz-box-sizing: border-box;
+        box-sizing: border-box;
+    }
+
+
+    .loginpage {
+        background: #f2f2f2;
+    }
+
+    @media (min-width: 1200px) {
+        .container {
+            width: 1170px;
+        }
+    }
+    @media (min-width: 992px) {
+        .container {
+            width: 970px;
+        }
+    }
+    @media (min-width: 768px) {
+        .container {
+            width: 750px;
+        }
+    }
+    .container, .container-fluid {
+        padding-left: 15px;
+        padding-right: 15px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .row {
+        margin-left: -15px;
+        margin-right: -15px;
+    }
+    .loginpage .form-box .univ-identity-box {
+        border-radius: 30px 0 0 30px;
+        padding: 30px;
+        color: #fff;
+        min-height: 443px;
+        transition: 1s;
+    }
+    .loginpage .form-box .univ-identity-box {
+        background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(https://assets.siakadcloud.com/uploads/untan/bgaplikasi/1440.jpg) bottom;
+        background-size: cover;
+        
+    }
+    .loginpage .form-box {
+        border-radius: 30px;
+        box-shadow: 0 0 35px 0 rgb(154 161 171 / 20%);
+    }
+    .loginpage .form-box {
+        background: #fff;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        min-height: 443px;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .form-box{
+        width: 66.666667%;
+        float: left;
+    }
+    .loginpage .form-box > [class*="col-"] {
+        flex-grow: 1;
+    }
+    .univ-identity-box{
+        width: 58.333333%;
+        float: left;
+        position: relative;
+    }
+    .loginpage .form-box .univ-identity-box .univ-text {
+        position: absolute;
+        bottom: 30px;
+    }
+    .loginpage .form-box .univ-identity-box .welcome {
+        color: #b6f100;
+        float: left;
+        border-bottom: 2px solid #b6f100;
+        text-transform: uppercase;
+        padding-bottom: 10px;
+    }
+    .loginpage .form-box .form-login {
+        padding: 20px;
+        text-align: center;
+        animation-delay: 1s;
+    }
+
+    .clearfix:after, .clearfix:before {
+        content: " ";
+        display: table;
+    }
+
+    .form-login {
+        padding: 20px 30px !important;
+        width: 41.666667%;
+        float: left;
+        position: relative;
+        min-height: 1px;
+    }
+    .loginpage .form-box .form-login img.logo {
+        max-width: 90%;
+        max-height: 100px;
+        text-align: center;
+    }
+    form {
+        display: block;
+        margin-top: 0em;
+        unicode-bidi: isolate;
+    }
+    .alert {
+        display: none;
+        background: #e74c3c;
+        padding: 15px;
+        border: 1px solid transparent;
+        border-radius: 4px;
+        margin-bottom: 20px;
+        border-color: #ebccd1;
+        color: #fff;
+        padding-right: 35px;
+    }
+    .logbut{
+        width: 100%;
+        float: left;
+        position: relative;
+        min-height: 1px;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .login a {
+        font-size: 14px;
+    }
+    .button{
+        border-radius: .3rem;
+        transition: 0.5s;
+        display: block;
+        width: 100%;
+        color: #333;
+        background-color: #fff;
+        border-color: #312c2c;
+        margin-bottom: 0;
+        text-align: center;
+        touch-action: manipulation;
+        cursor: pointer;
+        border: 1px solid;
+        white-space: nowrap;
+        padding: 6px 12px;
+        line-height: 1.42857;
+        border-radius: 4px;
+        -webkit-user-select: none;
+        user-select: none;
+    }
+    .button:hover{
+        background-color: rgb(168, 168, 168);
+        transition: 1.2s;
+    }
+    .login-email {
+        display: flex;
+        position: relative;
+        padding: 1.25rem 0;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+    .title-line {
+        display: flex;
+        width: 100%;
+        border-top: 1px solid #E0E3E7;
+    }
+    .title-text {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 14px;
+        line-height: 1.25rem;
+        font-weight: 500;
+        color: #99A1AE;
+        background-color: #ffffff;
+        width: 165px;
+        text-align: center;
+    }
+    .form-group {
+        text-align: left;
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+    .form-control{
+        margin-bottom: 10px;
+        color: #555;
+        display: block;
+    }
+    .input-line {
+        font-size: 13px;
+        border: none;
+        border-bottom: 1px solid #ccc;
+        outline: 0;
+        height: 2rem;
+        width: 100%;
+        box-shadow: none;
+        box-sizing: content-box;
+        transition: all 0.3s;
+        padding: 0.2rem 0;
+        line-height: 1.5;
+        background-image: none;
+        border-radius: 0;
+        margin-top: 0.2rem;
+        background-color: transparent;
+    }
+    input{
+        color: inherit;
+        font: inherit;
+        margin: 0;
+    }
+    input:not([type="image" i], [type="range" i], [type="checkbox" i], [type="radio" i]) {
+        overflow-clip-margin: 0px !important;
+        overflow: clip !important;
+    }
+    input[type="text" i] {
+        padding-block: 1px;
+        padding-inline: 2px;
+    }
+    .password {
+        position: relative;
+    }
+    .showbtn {
+        cursor: pointer;
+        overflow: hidden;
+        right: 15px;
+        position: absolute;
+        top: 10px;
+        cursor: pointer;
+    }
+    .fa {
+        font: normal normal normal 14px / 1 FontAwesome;
+        font-size: inherit;
+        text-rendering: auto;
+        -webkit-font-smoothing: antialiased;
+        display: inline-block;
+    }
+    .fa-eye:before {
+        content: "";
+    }
+    .fa-eye:before {
+        content: "\f06e";
+    }
+    .fa-eye-slash:before {
+        content: "";
+    }
+    .fa-eye-slash:before {
+        content: "\f070";
+    }
+    .btn {
+        border-radius: .3rem;
+        background-color: #0067bd;
+        font-size: 14px;
+        background: #0058a8;
+        box-shadow: 0 0 0 0 #fff;
+        transition: 0.5s;
+        display: block;
+        width: 100%;
+        color: #fff;
+        margin-bottom: 0;
+        font-weight: 400;
+        text-align: center;
+        touch-action: manipulation;
+        cursor: pointer;
+        border: 1px solid transparent;
+        white-space: nowrap;
+        padding: 6px 12px;
+        line-height: 1.42857;
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+    }
+
+    img{
+        border: 0;
+        vertical-align: middle;
+    }
+    img.logo{
+        max-width: 90%;
+        max-height: 100px;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    .masuktxt{
+        display: block;
+        font-size: 20px;
+        font-weight: 600    ;
+    }
+    .text-light {
+        font-weight: lighter;
+    }
+    .no-margin {
+        margin: 0;
+    }
+    .text-center {
+        text-align: center;
+    }
+    .pull-right {
+        float: right !important;
+    }
+    .lupasandi {
+        font-size: 13px;
+        padding: 0px 0px 25px 0px;
+        text-decoration-line: underline;
+        font-weight: 600;
+    }
